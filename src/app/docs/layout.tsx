@@ -12,7 +12,7 @@ const customTree: TreeType = {
       type: "page",
       name: "BEBRA",
       url: "/docs",
-      icon: <Image src="/bebra.png" alt="BEBRA" width={20} height={20} />,
+      icon: <Image src="/bebra.png" alt="bebra" width={20} height={20} />,
     },
     {
       type: "page",
@@ -24,7 +24,7 @@ const customTree: TreeType = {
       type: "page",
       name: "API",
       url: "/docs/api",
-      icon: <Image src="/bebra3.png" alt="API" width={20} height={20} />,
+      icon: <Image src="/bebra3.png" alt="bebra" width={20} height={20} />,
     },
 
     {
@@ -74,7 +74,7 @@ const customTree: TreeType = {
       type: "page",
       name: "Codono",
       url: "/docs/Exchanges/Bitrealm2",
-      icon: <Image src="/bebra.png" alt="Codono" width={20} height={20} />,
+      icon: <Image src="/bebra5.png" alt="Codono" width={20} height={20} />,
     },
     {
       type: "page",
