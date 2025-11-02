@@ -1,107 +1,103 @@
-import { DocsLayout, type DocsLayoutProps } from 'fumadocs-ui/layouts/docs';
-import type { ReactNode } from 'react';
-import { baseOptions, linkItems } from '@/app/layout.config';
-import { source } from '@/lib/source';
+import { DocsLayout, type DocsLayoutProps } from "fumadocs-ui/layouts/docs";
+import type { ReactNode } from "react";
+import Image from "next/image";
+import { baseOptions, linkItems } from "@/app/layout.config";
 
-// Создаем кастомную структуру навигации
-const customTree = {
-  name: 'Docs',
+type TreeType = DocsLayoutProps["tree"];
+
+const customTree: TreeType = {
+  name: "Docs",
   children: [
-    // Существующие страницы
-    { 
-      type: 'page', 
-      name: 'BEBRA', 
-      url: '/docs',
-      icon: <img src="/bebra.png" alt="Bebra" className="w-4 h-4" />
-    },
-    { 
-      type: 'page', 
-      name: 'Refund Policy', 
-      url: '/docs/refund',
-      icon: '📖'
-    },
-    { 
-      type: 'page', 
-      name: 'API', 
-      url: '/docs/api',
-      icon: '🔌'
-    },
-    
-    // ⭐ КАТЕГОРИЯ EXCHANGES КАК SEPARATOR
-    { 
-      type: 'separator', 
-      name: 'Exchanges',
-      icon: ''
-    },
-    
-    // ⭐ ВЫДВИЖНОЕ МЕНЮ YUKITALE
     {
-      type: 'folder',
-      name: 'Yukitale',
-      icon: <img src="/yukitale.png" alt="Bebra" className="w-4 h-4" />,
-      index: { 
-        type: 'page', 
-        name: 'Yukitale',
-        url: '/docs/Exchanges/Yukitale',
-        icon: '⭐'
+      type: "page",
+      name: "BEBRA",
+      url: "/docs",
+      icon: <Image src="/bebra.png" alt="BEBRA" width={20} height={20} />,
+    },
+    {
+      type: "page",
+      name: "Refund Policy",
+      url: "/docs/refund",
+      icon: <Image src="/bebra.png" alt="Refund Policy" width={20} height={20} />,
+    },
+    {
+      type: "page",
+      name: "API",
+      url: "/docs/api",
+      icon: <Image src="/bebra.png" alt="API" width={20} height={20} />,
+    },
+
+    {
+      type: "separator",
+      name: "Exchanges",
+    },
+
+    {
+      type: "folder",
+      name: "Yukitale",
+      icon: <Image src="/yukitale.png" alt="Yukitale" width={20} height={20} />,
+      index: {
+        type: "page",
+        name: "Yukitale",
+        url: "/docs/Exchanges/Yukitale",
+        icon: <Image src="/yukitale.png" alt="Yukitale" width={20} height={20} />,
       },
       children: [
-        { 
-          type: 'page', 
-          name: 'Yukitale 1', 
-          url: '/docs/Exchanges/Yukitale/yukitale-1',
-          icon: <img src="/yukitale1.png" alt="Bebra" className="w-4 h-4" />,
+        {
+          type: "page",
+          name: "Yukitale 1",
+          url: "/docs/Exchanges/Yukitale/yukitale-1",
+          icon: <Image src="/yukitale1.png" alt="Yukitale 1" width={20} height={20} />,
         },
-        { 
-          type: 'page', 
-          name: 'Yukitale 2', 
-          url: '/docs/Exchanges/Yukitale/yukitale-2',
-          icon: <img src="/yukitale2.png" alt="Bebra" className="w-4 h-4" />,
+        {
+          type: "page",
+          name: "Yukitale 2",
+          url: "/docs/Exchanges/Yukitale/yukitale-2",
+          icon: <Image src="/yukitale2.png" alt="Yukitale 2" width={20} height={20} />,
         },
-        { 
-          type: 'page', 
-          name: 'Yellow', 
-          url: '/docs/Exchanges/Yukitale/yellow',
-          icon: <img src="/yukitale3.png" alt="Bebra" className="w-4 h-4" />,
+        {
+          type: "page",
+          name: "Yellow",
+          url: "/docs/Exchanges/Yukitale/yellow",
+          icon: <Image src="/yukitale3.png" alt="Yellow" width={20} height={20} />,
         },
-      ]
+      ],
     },
-    
-    // Другие страницы под категорией Exchanges
-    { 
-      type: 'page', 
-      name: 'Bitrealm', 
-      url: '/docs/Exchanges/Bitrealm',
-      icon: '🔘'
+
+    {
+      type: "page",
+      name: "Bitrealm",
+      url: "/docs/Exchanges/Bitrealm",
+      icon: <Image src="/bebra.png" alt="Bitrealm" width={20} height={20} />,
     },
-       { 
-      type: 'page', 
-      name: 'Codono', 
-      url: '/docs/Exchanges/Bitrealm2',
-      icon: '🔘'
+    {
+      type: "page",
+      name: "Codono",
+      url: "/docs/Exchanges/Bitrealm2",
+      icon: <Image src="/bebra.png" alt="Codono" width={20} height={20} />,
     },
-       { 
-      type: 'page', 
-      name: 'Bizzan', 
-      url: '/docs/Exchanges/Bitrealm3',
-      icon: '🔘'
+    {
+      type: "page",
+      name: "Bizzan",
+      url: "/docs/Exchanges/Bitrealm3",
+      icon: <Image src="/bebra.png" alt="Bizzan" width={20} height={20} />,
     },
-       { 
-      type: 'page', 
-      name: 'BTC-Alpha', 
-      url: '/docs/Exchanges/Bitrealm4',
-      icon: '🔘'
+    {
+      type: "page",
+      name: "BTC-Alpha",
+      url: "/docs/Exchanges/Bitrealm4",
+      icon: <Image src="/bebra.png" alt="BTC-Alpha" width={20} height={20} />,
     },
-  ]
+  ],
 };
 
 const docsOptions: DocsLayoutProps = {
   ...baseOptions,
-  tree: customTree, // ⭐ ИСПОЛЬЗУЕМ КАСТОМНУЮ СТРУКТУРУ
+  tree: customTree,
   links: [linkItems[linkItems.length - 1]],
   sidebar: {
-    tabs: false
-  }
+    tabs: false,
+  },
 };
 
 export default function Layout({ children }: { children: ReactNode }) {
