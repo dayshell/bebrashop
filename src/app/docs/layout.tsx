@@ -18,13 +18,13 @@ const customTree: TreeType = {
       type: "page",
       name: "Refund Policy",
       url: "/docs/refund",
-      icon: <Image src="/bebra.png" alt="Refund Policy" width={20} height={20} />,
+      icon: <Image src="/bebra2.png" alt="Refund Policy" width={20} height={20} />,
     },
     {
       type: "page",
       name: "API",
       url: "/docs/api",
-      icon: <Image src="/bebra.png" alt="API" width={20} height={20} />,
+      icon: <Image src="/bebra3.png" alt="API" width={20} height={20} />,
     },
 
     {
@@ -68,7 +68,7 @@ const customTree: TreeType = {
       type: "page",
       name: "Bitrealm",
       url: "/docs/Exchanges/Bitrealm",
-      icon: <Image src="/bebra.png" alt="Bitrealm" width={20} height={20} />,
+      icon: <Image src="/bebra4.png" alt="Bitrealm" width={20} height={20} />,
     },
     {
       type: "page",
@@ -80,13 +80,13 @@ const customTree: TreeType = {
       type: "page",
       name: "Bizzan",
       url: "/docs/Exchanges/Bitrealm3",
-      icon: <Image src="/bebra.png" alt="Bizzan" width={20} height={20} />,
+      icon: <Image src="/bebra5.png" alt="Bizzan" width={20} height={20} />,
     },
     {
       type: "page",
       name: "BTC-Alpha",
       url: "/docs/Exchanges/Bitrealm4",
-      icon: <Image src="/bebra.png" alt="BTC-Alpha" width={20} height={20} />,
+      icon: <Image src="/bebra6.png" alt="BTC-Alpha" width={20} height={20} />,
     },
   ],
 };
